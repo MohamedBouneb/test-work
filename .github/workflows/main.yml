@@ -1,0 +1,17 @@
+name: test-workflow
+
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  test-job:
+    runs-on: ubuntu-20.04
+
+    steps:
+      - name: test
+        run: echo " testing workflow Repqtonn .... "
+      
+  
